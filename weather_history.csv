@@ -88,3 +88,4 @@ timestamp,city,temperature,humidity,weather_condition
 2026-12-05 20:07:11,Raleigh,73.31,78,scattered clouds
 2026-12-06 02:10:23,Raleigh,61.38,93,mist
 2026-12-06 11:35:11,Raleigh,55.13,88,broken clouds
+2026-12-06 20:06:39,Raleigh,69.39,82,overcast clouds
